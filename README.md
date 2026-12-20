@@ -10,9 +10,9 @@
 
 ### 📖 品牌介绍
 * **官方名称：** 一元机场
-* **官网：** [官网](https://xn--4gq62f52gdss.top/#/register?code=0OorvZ86)
-* **邀请码：** [邀请码](https://go.travisbreaker34.dpdns.org/yiyuan)
-* **备用链接：** [备用链接](https://xn--4gq62f52gdss.top/#/register?code=0OorvZ86)
+* **官网：** [一元 - Register Now](https://xn--4gq62f52gdss.top/#/register?code=0OorvZ86)
+* **邀请码：** [使用邀请码注册一元机场](https://go.travisbreaker34.dpdns.org/yiyuan)
+* **备用链接：** [一元 - Register](https://xn--4gq62f52gdss.top/#/register?code=0OorvZ86)
 * **行业地位：** **非常便宜的直连机场**，**灵车中的元老**，**12 元一年**，**备用很香**！线路是**直连**架构，不是顶级专线，晚高峰和特殊时期的稳定性会比专线弱一些；适合**预算有限、轻度使用、备用**的朋友。
 * 🎁 最新优惠码与测速见博客评测：[{直连} 一元机场 低价直连机场](https://travisblog.qzz.io/article/yiyuan-review)
 
