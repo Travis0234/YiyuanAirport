@@ -8,13 +8,6 @@
 
 **[Travis Blog — travisblog.qzz.io](https://travisblog.qzz.io/)**：机场详细评测、科普文章、TG 推荐都在这里，先看评测再选机场！
 
-## 🔰 更多机场推荐
-
-> [!TIP]
-> | 🔰 更多稳定机场 | 💰 便宜低价机场 |
-> |:---: |:---: |
-> | [**高性价比机场推荐**](https://github.com/Travis0234/Nexitally/blob/main/更多机场推荐.md) | [**点击进入便宜推荐**](https://github.com/Travis0234/Nexitally/blob/main/便宜低价机场推荐.md) |
-
 ### 📖 品牌介绍
 * **官方名称：** 一元机场
 * **官网：** [一元机场 - Register](https://xn--4gq62f52gdss.top/#/register?code=0OorvZ86)
@@ -42,6 +35,5 @@
 2. 根据您的设备下载对应客户端（Clash / Surge 等）。
 3. 导入订阅链接，享受极致专线体验！
 
-想要更稳的顶级专线，可以试试 [Nexitally 奶昔机场官网邀请入口](https://dub.sh/2T7RxaI)。
 
 > ☕ 如果这份内容对你有帮助，欢迎支持作者：USDT（TRON）`TQMFY25uEg9BRzAwT1sa5gYKwXNN9gUpA2`
